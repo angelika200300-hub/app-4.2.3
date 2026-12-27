@@ -1,0 +1,14 @@
+.headerTitle {position: relative;}
+
+.headerMe {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  justify-content: center;
+}
+
+.hederTitleMe {opacity: 50%;}
+

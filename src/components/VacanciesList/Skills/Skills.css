@@ -1,0 +1,27 @@
+.pillLabel {
+    font-size: 12px;
+    font-weight: 400;
+}
+
+.skillsSearch {
+    flex: 1;
+}
+
+.skillsSearchLabel {
+    font-weight: 600;
+    font-size: 14px;
+    padding-bottom: 12px;
+}
+
+.skillsButton {
+    opacity: 0.5;
+}
+
+.skillsPill {
+    padding-top: 12px;
+     height: 100%;
+}
+
+.skillsBottom {
+    margin-top: 10px
+}

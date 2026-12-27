@@ -1,0 +1,12 @@
+body {
+  font-family: 'Open Sans', system-ui, -apple-system, sans-serif;
+  margin: 0;
+    background-color: #F6F6F7;
+
+}
+
+:root {
+  --mantine-font-family: 'Open Sans', system-ui, sans-serif;
+}
+
+
