@@ -5,6 +5,7 @@ import packageJson from "./package.json" with { type: "json" }
 
 // https://vitejs.dev/config/
 export default defineConfig({
+  base: '/app-4.2.3/',
   plugins: [react()],
   resolve: {
     alias: {
